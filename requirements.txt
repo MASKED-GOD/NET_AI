@@ -1,0 +1,12 @@
+torch>=2.1
+stable-baselines3>=2.3.0
+gymnasium>=0.29.1
+onnx>=1.14.0
+onnxruntime>=1.16.0
+numpy>=1.24
+pandas>=2.0
+openpyxl>=3.1
+streamlit>=1.36
+gradio>=4.44
+plotly>=5.22
+
